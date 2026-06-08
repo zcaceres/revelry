@@ -11,6 +11,6 @@
   "license": "MIT",
   "dependencies": {
     "afplay": "^1.0.3",
-    "express": "^4.16.3"
+    "express": "^4.22.2"
   }
 }
